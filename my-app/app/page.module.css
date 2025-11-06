@@ -1,0 +1,25 @@
+.page {
+  padding: 24px;
+}
+
+.intro {
+  max-width: 640px;
+  font-size: 20px;
+  line-height: 32px;
+  color: #222;
+}
+
+.intro h1 {
+  max-width: 320px;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 48px;
+  color: #111;
+}
+
+.intro p {
+  max-width: 440px;
+  font-size: 18px;
+  line-height: 28px;
+  color: #555;
+}
